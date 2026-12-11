@@ -29,7 +29,7 @@ abstract class AbstractKoma {
     fill(#FF0000, SQUARESIZE);
     rect(this.x*SQUARESIZE, this.y*SQUARESIZE, SQUARESIZE, SQUARESIZE);
   }
-  void move(int toX, int toY) {
+   void move(int toX, int toY) {
     AbstractKoma koma = komaList.getKomaFromPlace(toX, toY);
     if (koma==null) this.updatePos(toX, toY);
     else if (koma.team != gs.turn) this.moveAndCapture(koma, toX, toY);
